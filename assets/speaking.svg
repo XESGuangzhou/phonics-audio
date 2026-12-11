@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="开口说英语插画：卡通麦克风与对话气泡">
+  <circle cx="60" cy="64" r="46" fill="#DCEFFC"/>
+  <!-- Cute speech bubble top-right -->
+  <path d="M62 20h34c7 0 12 5 12 11v12c0 6-5 11-12 11H82l-10 8v-8H62c-7 0-12-5-12-11V31c0-6 5-11 12-11Z" fill="#FFFFFF" stroke="#344054" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cute sound dots inside bubble -->
+  <circle cx="68" cy="37" r="3.2" fill="#5FA8D3"/>
+  <circle cx="79" cy="37" r="3.2" fill="#FFD166"/>
+  <circle cx="90" cy="37" r="3.2" fill="#F26B60"/>
+
+  <!-- Sound waves left -->
+  <path d="M22 50c-4 6-4 14 0 20M15 44c-6 9-6 23 0 32" stroke="#5FA8D3" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Cute smiling microphone -->
+  <rect x="36" y="34" width="26" height="40" rx="13" fill="#82B9DE" stroke="#344054" stroke-width="3.2"/>
+  <path d="M37 46h24" stroke="#344054" stroke-width="2.4"/>
+  <!-- Smiling face on mic -->
+  <circle cx="44" cy="56" r="2.2" fill="#344054"/><circle cx="54" cy="56" r="2.2" fill="#344054"/>
+  <path d="M46 62c2 2.5 4 2.5 6 0" stroke="#344054" stroke-width="2.3" stroke-linecap="round"/>
+  <circle cx="41" cy="60" r="2.5" fill="#FF9E94" opacity=".75"/><circle cx="57" cy="60" r="2.5" fill="#FF9E94" opacity=".75"/>
+
+  <!-- Mic U-stand and base -->
+  <path d="M30 62c0 12 8 20 19 20s19-8 19-20" stroke="#344054" stroke-width="3.2" stroke-linecap="round"/>
+  <line x1="49" y1="82" x2="49" y2="96" stroke="#344054" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M36 96h26" stroke="#344054" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Little music note -->
+  <circle cx="94" cy="76" r="4.5" fill="#F26B60" stroke="#344054" stroke-width="2.4"/>
+  <path d="M98 76V61l8 2.5" stroke="#344054" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T10:38:45Z",
+  "stats": {
+    "total": 78,
+    "available": 78,
+    "missing": 0
+  },
+  "letters": {
+    "A": {
+      "1": "audio/a1.m4a",
+      "2": "audio/a2.m4a",
+      "3": "audio/a3.m4a"
+    },
+    "B": {
+      "1": "audio/b1.m4a",
+      "2": "audio/b2.m4a",
+      "3": "audio/b3.m4a"
+    },
+    "C": {
+      "1": "audio/c1.m4a",
+      "2": "audio/c2.m4a",
+      "3": "audio/c3.m4a"
+    },
+    "D": {
+      "1": "audio/d1.m4a",
+      "2": "audio/d2.m4a",
+      "3": "audio/d3.m4a"
+    },
+    "E": {
+      "1": "audio/e1.m4a",
+      "2": "audio/e2.m4a",
+      "3": "audio/e3.m4a"
+    },
+    "F": {
+      "1": "audio/f1.m4a",
+      "2": "audio/f2.m4a",
+      "3": "audio/f3.m4a"
+    },
+    "G": {
+      "1": "audio/g1.m4a",
+      "2": "audio/g2.m4a",
+      "3": "audio/g3.m4a"
+    },
+    "H": {
+      "1": "audio/h1.m4a",
+      "2": "audio/h2.m4a",
+      "3": "audio/h3.m4a"
+    },
+    "I": {
+      "1": "audio/i1.m4a",
+      "2": "audio/i2.m4a",
+      "3": "audio/i3.m4a"
+    },
+    "J": {
+      "1": "audio/j1.m4a",
+      "2": "audio/j2.m4a",
+      "3": "audio/j3.m4a"
+    },
+    "K": {
+      "1": "audio/k1.m4a",
+      "2": "audio/k2.m4a",
+      "3": "audio/k3.m4a"
+    },
+    "L": {
+      "1": "audio/l1.m4a",
+      "2": "audio/l2.m4a",
+      "3": "audio/l3.m4a"
+    },
+    "M": {
+      "1": "audio/m1.m4a",
+      "2": "audio/m2.m4a",
+      "3": "audio/m3.m4a"
+    },
+    "N": {
+      "1": "audio/n1.m4a",
+      "2": "audio/n2.m4a",
+      "3": "audio/n3.m4a"
+    },
+    "O": {
+      "1": "audio/o1.m4a",
+      "2": "audio/o2.m4a",
+      "3": "audio/o3.m4a"
+    },
+    "P": {
+      "1": "audio/p1.m4a",
+      "2": "audio/p2.m4a",
+      "3": "audio/p3.m4a"
+    },
+    "Q": {
+      "1": "audio/q1.m4a",
+      "2": "audio/q2.m4a",
+      "3": "audio/q3.m4a"
+    },
+    "R": {
+      "1": "audio/r1.m4a",
+      "2": "audio/r2.m4a",
+      "3": "audio/r3.m4a"
+    },
+    "S": {
+      "1": "audio/s1.m4a",
+      "2": "audio/s2.m4a",
+      "3": "audio/s3.m4a"
+    },
+    "T": {
+      "1": "audio/t1.m4a",
+      "2": "audio/t2.m4a",
+      "3": "audio/t3.m4a"
+    },
+    "U": {
+      "1": "audio/u1.m4a",
+      "2": "audio/u2.m4a",
+      "3": "audio/u3.m4a"
+    },
+    "V": {
+      "1": "audio/v1.m4a",
+      "2": "audio/v2.m4a",
+      "3": "audio/v3.m4a"
+    },
+    "W": {
+      "1": "audio/w1.m4a",
+      "2": "audio/w2.m4a",
+      "3": "audio/w3.m4a"
+    },
+    "X": {
+      "1": "audio/x1.m4a",
+      "2": "audio/x2.m4a",
+      "3": "audio/x3.m4a"
+    },
+    "Y": {
+      "1": "audio/y1.m4a",
+      "2": "audio/y2.m4a",
+      "3": "audio/y3.m4a"
+    },
+    "Z": {
+      "1": "audio/z1.m4a",
+      "2": "audio/z2.m4a",
+      "3": "audio/z3.m4a"
+    }
+  }
+}

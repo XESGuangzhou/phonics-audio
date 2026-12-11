@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="字母小火车插画：载有英文字母的卡通小火车">
+  <circle cx="60" cy="64" r="46" fill="#FFEBD6"/>
+  <!-- Fluffy steam puffs -->
+  <circle cx="32" cy="34" r="7" fill="#FFFFFF" stroke="#E8C29B" stroke-width="2.2"/>
+  <circle cx="44" cy="24" r="9" fill="#FFFFFF" stroke="#E8C29B" stroke-width="2.2"/>
+  <circle cx="59" cy="22" r="6" fill="#FFFFFF" stroke="#E8C29B" stroke-width="2.2"/>
+
+  <!-- Track line -->
+  <path d="M12 96h96" stroke="#D4A373" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="7 6"/>
+
+  <!-- Coupling bar -->
+  <line x1="60" y1="78" x2="72" y2="78" stroke="#344054" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Locomotive engine (left) -->
+  <rect x="26" y="42" width="10" height="16" rx="4" fill="#FFD166" stroke="#344054" stroke-width="3"/>
+  <path d="M22 56h36c4 0 6 3 6 7v21H18V62c0-4 2-6 4-6Z" fill="#FF9E67" stroke="#344054" stroke-width="3.2" stroke-linejoin="round"/>
+  <rect x="40" y="44" width="22" height="20" rx="5" fill="#F26B60" stroke="#344054" stroke-width="3"/>
+  <rect x="44" y="49" width="14" height="10" rx="3" fill="#FFF8E1" stroke="#344054" stroke-width="2.2"/>
+  <!-- Cute smiling face on engine front -->
+  <circle cx="27" cy="69" r="2.2" fill="#344054"/><circle cx="35" cy="69" r="2.2" fill="#344054"/>
+  <path d="M29 74c1.5 2 3 2 4.5 0" stroke="#344054" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Alphabet carriage (right) -->
+  <rect x="70" y="54" width="36" height="30" rx="8" fill="#FFD166" stroke="#344054" stroke-width="3.2"/>
+  <rect x="76" y="60" width="24" height="18" rx="5" fill="#FFF9E6"/>
+  <text x="88" y="74" text-anchor="middle" font-family="Nunito, Comic Sans MS, Arial Rounded MT Bold, sans-serif" font-size="14" font-weight="800" fill="#D9534F">a-b</text>
+
+  <!-- Wheels -->
+  <circle cx="28" cy="88" r="8" fill="#526071" stroke="#344054" stroke-width="3"/><circle cx="28" cy="88" r="3" fill="#FFE082"/>
+  <circle cx="52" cy="88" r="8" fill="#526071" stroke="#344054" stroke-width="3"/><circle cx="52" cy="88" r="3" fill="#FFE082"/>
+  <circle cx="79" cy="88" r="7" fill="#526071" stroke="#344054" stroke-width="3"/><circle cx="79" cy="88" r="2.6" fill="#FFE082"/>
+  <circle cx="97" cy="88" r="7" fill="#526071" stroke="#344054" stroke-width="3"/><circle cx="97" cy="88" r="2.6" fill="#FFE082"/>
+</svg>
