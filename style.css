@@ -117,10 +117,7 @@ html, body {
 }
 
 .title-accent {
-  background: linear-gradient(135deg, #FF7B54 0%, #F25C54 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: #F25C54;
 }
 
 .hero-subtitle {
