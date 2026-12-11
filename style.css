@@ -18,8 +18,9 @@
   --radius-lg: 18px;
   --radius-md: 14px;
   --shadow-soft: 0 8px 24px rgba(52, 64, 84, 0.06);
-  --font-cn: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Rounded Mplus 1c", system-ui, -apple-system, sans-serif;
-  --font-en: "Nunito", "Comic Sans MS", "Arial Rounded MT Bold", "Chalkboard SE", system-ui, sans-serif;
+  --font-display: "ZCOOL KuaiLe", "YouYuan", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-cn: "PingFang SC", "Hiragino Sans GB", "YouYuan", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  --font-en: "Fredoka", "Arial Rounded MT Bold", "Nunito", "Chalkboard SE", system-ui, sans-serif;
 }
 
 *, *::before, *::after {
@@ -56,25 +57,32 @@ html, body {
 .brand-ribbon {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding: 5px 14px;
-  margin-bottom: 6px;
+  gap: 6px;
+  padding: 6px 16px;
+  margin-bottom: 8px;
   border-radius: 999px;
-  background: #FFFFFF;
-  border: 1.5px solid #FAD3CE;
-  font-size: 13px;
+  background: linear-gradient(135deg, #FF7A6B 0%, #F25C54 100%);
+  color: #FFFFFF;
+  font-family: var(--font-cn);
+  font-size: 13.5px;
   font-weight: 800;
-  color: #D94E43;
-  letter-spacing: 0.4px;
-  box-shadow: 0 2px 8px rgba(242, 107, 96, 0.08);
+  letter-spacing: 0.8px;
+  box-shadow: 0 3px 0 #D6453D, 0 6px 14px rgba(242, 92, 84, 0.24);
 }
 
-.brand-dot {
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: var(--coral);
+.brand-star {
+  width: 16px;
+  height: 16px;
   flex-shrink: 0;
+}
+
+.brand-sep {
+  opacity: 0.75;
+}
+
+.brand-sub {
+  font-weight: 700;
+  color: #FFF4D6;
 }
 
 .hero-art img {
@@ -86,33 +94,55 @@ html, body {
 }
 
 .hero-title {
-  margin: 2px 0 4px;
-  font-size: 26px;
+  margin: 4px 0 6px;
+  font-family: var(--font-display);
+  font-size: 32px;
   line-height: 1.25;
+  font-weight: 400;
+  letter-spacing: 1.5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  text-shadow: 0 2px 0 #FFFFFF, 0 4px 10px rgba(217, 107, 39, 0.12);
+}
+
+.title-primary {
+  color: #2D3748;
+}
+
+.title-dot {
+  color: #F4A261;
   font-weight: 800;
-  color: var(--ink);
-  letter-spacing: 0.5px;
+}
+
+.title-accent {
+  background: linear-gradient(135deg, #FF7B54 0%, #F25C54 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .hero-subtitle {
-  margin: 0 0 8px;
+  margin: 0 0 10px;
   font-family: var(--font-en);
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 700;
-  color: var(--coral);
-  letter-spacing: 0.4px;
+  color: #E07A5F;
+  letter-spacing: 0.8px;
 }
 
 .hero-guide {
   display: inline-block;
   margin: 0;
-  padding: 6px 16px;
+  padding: 6px 18px;
   border-radius: 999px;
   background: #FFFFFF;
-  border: 1.5px solid #F4D8B8;
+  border: 2px solid #F6DEC2;
   font-size: 14px;
-  font-weight: 600;
+  font-weight: 700;
   color: #7A5C38;
+  box-shadow: 0 2px 0 #F1D3B0;
 }
 
 /* 2. A-Z 字母选择网格 */
@@ -292,8 +322,10 @@ html, body {
 
 .card-title {
   margin: 0;
-  font-size: 20px;
-  font-weight: 800;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 400;
+  letter-spacing: 0.8px;
   color: var(--ink);
 }
 
@@ -535,32 +567,38 @@ html, body {
 .site-footer {
   margin-top: 24px;
   text-align: center;
-  padding: 14px 16px 18px;
-  border-radius: var(--radius-lg);
-  background: rgba(255, 255, 255, 0.72);
-  border: 1.5px dashed #EBDAC5;
+  padding: 18px 16px 20px;
+  border-radius: var(--radius-xl);
+  background: linear-gradient(180deg, #FFFDF9 0%, #FFF4E6 100%);
+  border: 2px solid #F3DFC6;
+  box-shadow: var(--shadow-soft);
 }
 
 .footer-cheer {
   margin: 0;
-  color: #7A6753;
-  font-size: 14px;
-  font-weight: 700;
+  font-family: var(--font-display);
+  color: #6B533B;
+  font-size: 17px;
+  letter-spacing: 0.8px;
 }
 
 .footer-brand {
-  margin-top: 8px;
+  margin-top: 12px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 2px;
+  gap: 6px;
 }
 
-.footer-brand-name {
+.footer-brand-pill {
+  display: inline-block;
+  padding: 4px 14px;
+  border-radius: 999px;
+  background: #FFE9E5;
+  color: #D94E43;
   font-size: 13px;
   font-weight: 800;
-  color: #D94E43;
-  letter-spacing: 0.3px;
+  letter-spacing: 0.5px;
 }
 
 .footer-brand-sub {
