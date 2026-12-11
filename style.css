@@ -49,8 +49,32 @@ html, body {
   background: linear-gradient(180deg, #FFFDF8 0%, #FFF4E4 100%);
   border: 2px solid #F6E4C8;
   border-radius: var(--radius-xl);
-  padding: 12px 16px 18px;
+  padding: 14px 16px 18px;
   box-shadow: var(--shadow-soft);
+}
+
+.brand-ribbon {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 14px;
+  margin-bottom: 6px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  border: 1.5px solid #FAD3CE;
+  font-size: 13px;
+  font-weight: 800;
+  color: #D94E43;
+  letter-spacing: 0.4px;
+  box-shadow: 0 2px 8px rgba(242, 107, 96, 0.08);
+}
+
+.brand-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--coral);
+  flex-shrink: 0;
 }
 
 .hero-art img {
@@ -507,16 +531,40 @@ html, body {
   display: none;
 }
 
-/* 4. 底部鼓励语 */
+/* 4. 底部鼓励语与品牌标注 */
 .site-footer {
   margin-top: 24px;
   text-align: center;
-  padding: 12px 16px;
-  color: #7A6753;
-  font-size: 14px;
-  font-weight: 600;
+  padding: 14px 16px 18px;
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.72);
+  border: 1.5px dashed #EBDAC5;
 }
 
-.site-footer p {
+.footer-cheer {
   margin: 0;
+  color: #7A6753;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.footer-brand {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.footer-brand-name {
+  font-size: 13px;
+  font-weight: 800;
+  color: #D94E43;
+  letter-spacing: 0.3px;
+}
+
+.footer-brand-sub {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
 }
